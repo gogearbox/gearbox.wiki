@@ -1,6 +1,6 @@
-## 
+### Welcome to the gearbox ⚙️
 
-🌟 Here will be a starting point for anyone who wishes to know about **gearbox** ⚙️ and its development process.
+🌟 Here will be a starting point for anyone who wishes to know about **gearbox** ⚙️ and its development process
 
 
 #### Getting Started 🎉

@@ -1,6 +1,4 @@
-## Contributing to gearbox ⚙️ 
-
-Newcomers are always welcome to contribute to gearbox, and we are happy to offer help to newcomers.
+**Newcomers** are always welcome to contribute to gearbox, and we are happy to offer help to newcomers.
 Before making changes, please first discuss the change you want to make through [Gitter](https://gitter.im/abahmed/gearbox), or email us at [gearbox@googlegroups.com](gearbox@googlegroups.com)
 ### There are many ways to contribute:
 

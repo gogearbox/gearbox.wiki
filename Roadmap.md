@@ -1,6 +1,6 @@
-Here is our roadmap for 2020
+## Here is our roadmap for 2020
 
-#### July, 2020
+### July, 2020
 
 Expected to be our first stable release and it will support these features
 
@@ -12,7 +12,8 @@ Expected to be our first stable release and it will support these features
 | Routing: Support Grouping            	|      In Progress    	|
 | Middleware & Next support            	|      Done      	|
 
-#### October, 2020
+
+### October, 2020
 
 (**Not finished TBD Later**)
 
